@@ -1,0 +1,17 @@
+# Scratch and generated working files
+work/
+
+# Local caches and agent/runtime internals
+.cache/
+.codex/
+.agents/
+
+# Presentation QA sidecars
+*.inspect.ndjson
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
